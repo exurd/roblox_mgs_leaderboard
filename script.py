@@ -33,6 +33,16 @@ TESTING = False
 
 
 requestSession = requests.Session()
+requestSession.headers = {
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Sec-GPC": "1",
+    "Upgrade-Insecure-Requests": "1",
+    "Sec-Fetch-Dest": "document",
+    "Sec-Fetch-Mode": "navigate",
+    "Sec-Fetch-Site": "same-origin",
+    "Priority": "u=0, i",
+}
 requestSession.headers["User-Agent"] = UserAgent(
         os="Linux",
         platforms="desktop",
@@ -104,6 +114,8 @@ def request_url(url, retry_amount=8, allow_404=False):
     return None
 
 
+# MGS CHECK START #
+
 check = request_url("https://metagamerscore.com/")
 if check is False:
     print("MGS is giving an error; skipping extraction for now...")
@@ -114,6 +126,14 @@ if check is None:
 print(f"MGS status code: {check.status_code}")
 print(f"MGS response headers:\n{check.headers}")
 requestSession.cookies = check.cookies
+requestSession.cookies.set(
+    name="mgs_member",
+    value="1",
+    domain="metagamerscore.com",
+    path="/"
+)
+
+# MGS CHECK END #
 
 
 def extract_table_info(table):
@@ -243,7 +263,12 @@ def get_mgs_leaderboard_stats(mgs_type):
                         r = JSC_PATTERN.match(c)
                         if r:
                             break
-                    requestSession.cookies.set("js_challenge_token", r[1])
+                    requestSession.cookies.set(
+                        name="js_challenge_token",
+                        value=r[1],
+                        domain="metagamerscore.com",
+                        path="/"
+                    )
                     # wait for a bit; the server doesn't like an instant response
                     time.sleep(generate_wait_time())
                     print(requestSession.headers)
