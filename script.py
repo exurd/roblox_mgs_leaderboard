@@ -436,14 +436,14 @@ if __name__ == "__main__":
         else:
             print("Grabbed list successfully!")
 
-            print("Dumping JSON as of now to console...")
-            print(toplist_dict)
+            # print("Dumping JSON as of now to console...")
+            # print(toplist_dict)
 
             print(f"Getting User IDs from {category}...")
             get_user_ids(toplist_dict)
 
-            print("Dumping finished JSON to console...")
-            print(toplist_dict)
+            # print("Dumping finished JSON to console...")
+            # print(toplist_dict)
 
             json_file_path = f"{category}_rblx.json"
             if not TESTING:
