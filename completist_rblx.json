@@ -176,7 +176,7 @@
     },
     "36": {
         "mgs_link": "/profile/27074",
-        "score": "537962",
+        "score": "541637",
         "roblox_id": 73030226
     },
     "37": {
@@ -616,7 +616,7 @@
     },
     "124": {
         "mgs_link": "/profile/37411",
-        "score": "104189",
+        "score": "104224",
         "roblox_id": 629354822
     },
     "125": {
@@ -766,7 +766,7 @@
     },
     "154": {
         "mgs_link": "/profile/37339",
-        "score": "82474",
+        "score": "82477",
         "roblox_id": 139513913
     },
     "155": {
@@ -796,7 +796,7 @@
     },
     "160": {
         "mgs_link": "/profile/37571",
-        "score": "79556",
+        "score": "79535",
         "roblox_id": 4734873891
     },
     "161": {
@@ -1051,7 +1051,7 @@
     },
     "211": {
         "mgs_link": "/profile/38794",
-        "score": "44055",
+        "score": "44046",
         "roblox_id": 2524461686
     },
     "212": {
@@ -1276,7 +1276,7 @@
     },
     "256": {
         "mgs_link": "/profile/38415",
-        "score": "31079",
+        "score": "31068",
         "roblox_id": null
     },
     "257": {
@@ -1935,24 +1935,24 @@
         "roblox_id": 105966237
     },
     "388": {
+        "mgs_link": "/profile/28721",
+        "score": "7608",
+        "roblox_id": 330190
+    },
+    "389": {
         "mgs_link": "/profile/31576",
         "score": "7494",
         "roblox_id": 19342270
     },
-    "389": {
+    "390": {
         "mgs_link": "/profile/24896",
         "score": "7416",
         "roblox_id": 9130958406
     },
-    "390": {
+    "391": {
         "mgs_link": "/profile/33011",
         "score": "7363",
         "roblox_id": 97168428
-    },
-    "391": {
-        "mgs_link": "/profile/28721",
-        "score": "7149",
-        "roblox_id": 330190
     },
     "392": {
         "mgs_link": "/profile/37617",
@@ -2570,13 +2570,13 @@
         "roblox_id": 977452116
     },
     "515": {
-        "mgs_link": "/profile/33691",
-        "score": "2",
-        "roblox_id": 117802326
-    },
-    "516": {
         "mgs_link": "/profile/7196",
         "score": "2",
         "roblox_id": 131206895
+    },
+    "516": {
+        "mgs_link": "/profile/33691",
+        "score": "2",
+        "roblox_id": 117802326
     }
 }
