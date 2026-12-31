@@ -6,12 +6,12 @@
     },
     "2": {
         "mgs_link": "/profile/23187",
-        "score": "10055713",
+        "score": "10059178",
         "roblox_id": 29666286
     },
     "3": {
         "mgs_link": "/profile/19425",
-        "score": "7737860",
+        "score": "7737729",
         "roblox_id": 3396114621
     },
     "4": {
@@ -31,7 +31,7 @@
     },
     "7": {
         "mgs_link": "/profile/20088",
-        "score": "3239824",
+        "score": "3237593",
         "roblox_id": 6459069
     },
     "8": {
@@ -46,7 +46,7 @@
     },
     "10": {
         "mgs_link": "/profile/38922",
-        "score": "1715316",
+        "score": "1741311",
         "roblox_id": 135388374
     },
     "11": {
@@ -81,7 +81,7 @@
     },
     "17": {
         "mgs_link": "/profile/33293",
-        "score": "1081990",
+        "score": "1076602",
         "roblox_id": 1370123388
     },
     "18": {
@@ -106,7 +106,7 @@
     },
     "22": {
         "mgs_link": "/profile/38757",
-        "score": "895167",
+        "score": "896814",
         "roblox_id": 126858530
     },
     "23": {
@@ -126,7 +126,7 @@
     },
     "26": {
         "mgs_link": "/profile/31091",
-        "score": "718563",
+        "score": "721021",
         "roblox_id": null
     },
     "27": {
@@ -166,7 +166,7 @@
     },
     "34": {
         "mgs_link": "/profile/38981",
-        "score": "545967",
+        "score": "548299",
         "roblox_id": 1465016752
     },
     "35": {
@@ -191,7 +191,7 @@
     },
     "39": {
         "mgs_link": "/profile/9819",
-        "score": "434779",
+        "score": "435020",
         "roblox_id": null
     },
     "40": {
@@ -216,7 +216,7 @@
     },
     "44": {
         "mgs_link": "",
-        "score": "390824",
+        "score": "390829",
         "roblox_id": null
     },
     "45": {
@@ -246,12 +246,12 @@
     },
     "50": {
         "mgs_link": "/profile/36175",
-        "score": "329249",
+        "score": "330216",
         "roblox_id": 1733284890
     },
     "51": {
         "mgs_link": "/profile/38911",
-        "score": "319429",
+        "score": "327427",
         "roblox_id": 1559381518
     },
     "52": {
@@ -291,18 +291,18 @@
     },
     "59": {
         "mgs_link": "/profile/35197",
-        "score": "271300",
+        "score": "271294",
         "roblox_id": 1071023887
     },
     "60": {
+        "mgs_link": "/profile/28090",
+        "score": "245225",
+        "roblox_id": 69612662
+    },
+    "61": {
         "mgs_link": "/profile/31591",
         "score": "242373",
         "roblox_id": null
-    },
-    "61": {
-        "mgs_link": "/profile/28090",
-        "score": "241808",
-        "roblox_id": 69612662
     },
     "62": {
         "mgs_link": "/profile/35383",
@@ -361,7 +361,7 @@
     },
     "73": {
         "mgs_link": "/profile/27350",
-        "score": "191057",
+        "score": "191062",
         "roblox_id": 391114511
     },
     "74": {
@@ -370,19 +370,19 @@
         "roblox_id": 10881493996
     },
     "75": {
+        "mgs_link": "/profile/31738",
+        "score": "189006",
+        "roblox_id": 254693948
+    },
+    "76": {
         "mgs_link": "/profile/37766",
         "score": "175370",
         "roblox_id": 163750456
     },
-    "76": {
+    "77": {
         "mgs_link": "/profile/30767",
         "score": "170387",
         "roblox_id": 406804391
-    },
-    "77": {
-        "mgs_link": "/profile/31738",
-        "score": "168993",
-        "roblox_id": 254693948
     },
     "78": {
         "mgs_link": "/profile/25781",
@@ -426,12 +426,12 @@
     },
     "86": {
         "mgs_link": "/profile/30279",
-        "score": "147783",
+        "score": "147768",
         "roblox_id": 14953929
     },
     "87": {
         "mgs_link": "/profile/31320",
-        "score": "146622",
+        "score": "146621",
         "roblox_id": 639181236
     },
     "88": {
@@ -540,24 +540,24 @@
         "roblox_id": null
     },
     "109": {
+        "mgs_link": "/profile/34346",
+        "score": "94302",
+        "roblox_id": 2722467628
+    },
+    "110": {
         "mgs_link": "/profile/33998",
         "score": "94059",
         "roblox_id": 2350853222
     },
-    "110": {
+    "111": {
         "mgs_link": "/profile/19485",
         "score": "94041",
         "roblox_id": 139816438
     },
-    "111": {
+    "112": {
         "mgs_link": "/profile/32523",
         "score": "92645",
         "roblox_id": 477579776
-    },
-    "112": {
-        "mgs_link": "/profile/34346",
-        "score": "92630",
-        "roblox_id": 2722467628
     },
     "113": {
         "mgs_link": "/profile/36107",
@@ -571,7 +571,7 @@
     },
     "115": {
         "mgs_link": "/profile/26669",
-        "score": "88650",
+        "score": "90286",
         "roblox_id": 319438417
     },
     "116": {
@@ -681,7 +681,7 @@
     },
     "137": {
         "mgs_link": "/profile/29126",
-        "score": "59721",
+        "score": "59726",
         "roblox_id": 174716109
     },
     "138": {
@@ -695,23 +695,23 @@
         "roblox_id": 47379885
     },
     "140": {
+        "mgs_link": "/profile/3321",
+        "score": "57932",
+        "roblox_id": null
+    },
+    "141": {
         "mgs_link": "/profile/28306",
         "score": "57533",
         "roblox_id": 1262689461
     },
-    "141": {
-        "mgs_link": "/profile/3321",
-        "score": "56965",
-        "roblox_id": null
-    },
     "142": {
         "mgs_link": "/profile/37684",
-        "score": "56038",
+        "score": "56043",
         "roblox_id": 488195036
     },
     "143": {
         "mgs_link": "/profile/36881",
-        "score": "55771",
+        "score": "55776",
         "roblox_id": 1289509364
     },
     "144": {
@@ -731,23 +731,23 @@
     },
     "147": {
         "mgs_link": "/profile/28893",
-        "score": "55097",
+        "score": "55106",
         "roblox_id": 29722073
     },
     "148": {
+        "mgs_link": "/profile/22686",
+        "score": "54813",
+        "roblox_id": 3841880910
+    },
+    "149": {
         "mgs_link": "/profile/32166",
         "score": "54136",
         "roblox_id": 157696723
     },
-    "149": {
+    "150": {
         "mgs_link": "/profile/27004",
         "score": "54020",
         "roblox_id": 130489002
-    },
-    "150": {
-        "mgs_link": "/profile/22686",
-        "score": "53125",
-        "roblox_id": 3841880910
     },
     "151": {
         "mgs_link": "/profile/30104",
@@ -810,29 +810,29 @@
         "roblox_id": 1835457724
     },
     "163": {
+        "mgs_link": "/profile/25789",
+        "score": "45871",
+        "roblox_id": 1276906588
+    },
+    "164": {
         "mgs_link": "/profile/38826",
         "score": "45336",
         "roblox_id": 1862505100
     },
-    "164": {
+    "165": {
         "mgs_link": "/profile/29872",
         "score": "45037",
         "roblox_id": 76417643
     },
-    "165": {
+    "166": {
         "mgs_link": "/profile/31676",
         "score": "44884",
         "roblox_id": 35433007
     },
-    "166": {
+    "167": {
         "mgs_link": "/profile/35567",
         "score": "43845",
         "roblox_id": 142651106
-    },
-    "167": {
-        "mgs_link": "/profile/25789",
-        "score": "43259",
-        "roblox_id": 1276906588
     },
     "168": {
         "mgs_link": "/profile/29749",
@@ -941,7 +941,7 @@
     },
     "189": {
         "mgs_link": "/profile/35029",
-        "score": "35474",
+        "score": "35479",
         "roblox_id": 618962989
     },
     "190": {
@@ -1011,7 +1011,7 @@
     },
     "203": {
         "mgs_link": "/profile/25887",
-        "score": "31437",
+        "score": "31442",
         "roblox_id": 125045492
     },
     "204": {
@@ -1091,7 +1091,7 @@
     },
     "219": {
         "mgs_link": "/profile/27553",
-        "score": "26377",
+        "score": "26374",
         "roblox_id": 17479101
     },
     "220": {
@@ -1135,18 +1135,18 @@
         "roblox_id": 214145024
     },
     "228": {
+        "mgs_link": "/profile/34526",
+        "score": "25307",
+        "roblox_id": 929628703
+    },
+    "229": {
         "mgs_link": "/profile/37910",
         "score": "25123",
         "roblox_id": 8180337473
     },
-    "229": {
-        "mgs_link": "/profile/34526",
-        "score": "24910",
-        "roblox_id": 929628703
-    },
     "230": {
         "mgs_link": "/profile/26759",
-        "score": "24128",
+        "score": "24078",
         "roblox_id": 3699826121
     },
     "231": {
@@ -1185,254 +1185,254 @@
         "roblox_id": 106435459
     },
     "238": {
-        "mgs_link": "/profile/35652",
-        "score": "22254",
-        "roblox_id": 4734873891
-    },
-    "239": {
         "mgs_link": "/profile/37571",
         "score": "22254",
         "roblox_id": 4734873891
     },
-    "240": {
+    "239": {
         "mgs_link": "/profile/35583",
         "score": "22241",
         "roblox_id": 4222122280
     },
-    "241": {
+    "240": {
         "mgs_link": "/profile/25672",
         "score": "22217",
         "roblox_id": 126665405
     },
-    "242": {
+    "241": {
         "mgs_link": "/profile/34722",
         "score": "21969",
         "roblox_id": 3838589116
     },
-    "243": {
+    "242": {
         "mgs_link": "/profile/31353",
         "score": "21917",
         "roblox_id": 1845289142
     },
-    "244": {
+    "243": {
         "mgs_link": "/profile/36791",
         "score": "21852",
         "roblox_id": 570456
     },
-    "245": {
+    "244": {
         "mgs_link": "/profile/21828",
-        "score": "21801",
+        "score": "21805",
         "roblox_id": 85713023
     },
-    "246": {
+    "245": {
         "mgs_link": "/profile/39571",
-        "score": "21655",
+        "score": "21660",
         "roblox_id": 8494577975
     },
-    "247": {
+    "246": {
         "mgs_link": "/profile/39365",
         "score": "21634",
         "roblox_id": 1750690458
     },
-    "248": {
+    "247": {
         "mgs_link": "/profile/38415",
         "score": "21152",
         "roblox_id": null
     },
-    "249": {
+    "248": {
         "mgs_link": "/profile/21344",
         "score": "21123",
         "roblox_id": 9105133400
     },
-    "250": {
+    "249": {
         "mgs_link": "/profile/39251",
         "score": "21052",
         "roblox_id": null
     },
-    "251": {
+    "250": {
         "mgs_link": "/profile/30621",
         "score": "20614",
         "roblox_id": null
     },
-    "252": {
+    "251": {
         "mgs_link": "/profile/37745",
         "score": "19821",
         "roblox_id": 547087677
     },
-    "253": {
+    "252": {
         "mgs_link": "/profile/37380",
         "score": "19753",
         "roblox_id": null
     },
-    "254": {
+    "253": {
         "mgs_link": "/profile/34790",
         "score": "19750",
         "roblox_id": 44083417
     },
-    "255": {
+    "254": {
         "mgs_link": "/profile/36300",
         "score": "19682",
         "roblox_id": 1582652250
     },
-    "256": {
+    "255": {
         "mgs_link": "/profile/37875",
-        "score": "19271",
+        "score": "19277",
         "roblox_id": 362826057
     },
-    "257": {
+    "256": {
         "mgs_link": "/profile/26493",
         "score": "19229",
         "roblox_id": 1015066556
     },
-    "258": {
+    "257": {
         "mgs_link": "/profile/35936",
         "score": "18998",
         "roblox_id": 296669562
     },
-    "259": {
+    "258": {
         "mgs_link": "/profile/22691",
         "score": "18918",
         "roblox_id": 2611907837
     },
-    "260": {
+    "259": {
         "mgs_link": "/profile/27046",
         "score": "18729",
         "roblox_id": 2338999931
     },
-    "261": {
+    "260": {
         "mgs_link": "/profile/24493",
         "score": "18230",
         "roblox_id": 106620033
     },
-    "262": {
+    "261": {
         "mgs_link": "/profile/21903",
         "score": "18100",
         "roblox_id": 666747743
     },
-    "263": {
+    "262": {
         "mgs_link": "/profile/32515",
         "score": "17673",
         "roblox_id": 2336725585
     },
-    "264": {
+    "263": {
         "mgs_link": "/profile/29755",
         "score": "17558",
         "roblox_id": 1509600534
     },
-    "265": {
+    "264": {
         "mgs_link": "/profile/39389",
         "score": "17452",
         "roblox_id": 5173296172
     },
-    "266": {
+    "265": {
         "mgs_link": "/profile/38763",
         "score": "17280",
         "roblox_id": 108910331
     },
-    "267": {
+    "266": {
         "mgs_link": "/profile/35428",
         "score": "17209",
         "roblox_id": 1663934204
     },
-    "268": {
+    "267": {
         "mgs_link": "/profile/39380",
         "score": "17092",
         "roblox_id": 2048746748
     },
-    "269": {
+    "268": {
         "mgs_link": "/profile/17307",
         "score": "17074",
         "roblox_id": 368979975
     },
-    "270": {
+    "269": {
         "mgs_link": "/profile/29504",
         "score": "16890",
         "roblox_id": 3388255909
     },
-    "271": {
+    "270": {
         "mgs_link": "/profile/32141",
         "score": "16840",
         "roblox_id": 631474129
     },
-    "272": {
+    "271": {
         "mgs_link": "/profile/6980",
-        "score": "16139",
+        "score": "16143",
         "roblox_id": 119205656
     },
-    "273": {
+    "272": {
         "mgs_link": "/profile/24750",
         "score": "15840",
         "roblox_id": 2382094873
     },
-    "274": {
+    "273": {
         "mgs_link": "/profile/38599",
         "score": "15800",
         "roblox_id": 4117465850
     },
-    "275": {
+    "274": {
         "mgs_link": "/profile/32623",
         "score": "15751",
         "roblox_id": 721024447
     },
-    "276": {
+    "275": {
         "mgs_link": "/profile/35786",
         "score": "15692",
         "roblox_id": 3402743893
     },
-    "277": {
+    "276": {
         "mgs_link": "/profile/34035",
         "score": "15288",
         "roblox_id": 2560262759
     },
-    "278": {
+    "277": {
         "mgs_link": "/profile/37183",
         "score": "15257",
         "roblox_id": 2945390053
     },
-    "279": {
+    "278": {
         "mgs_link": "/profile/38879",
         "score": "14842",
         "roblox_id": 8910134748
     },
-    "280": {
+    "279": {
         "mgs_link": "/profile/36647",
         "score": "14791",
         "roblox_id": 7459097577
     },
-    "281": {
+    "280": {
         "mgs_link": "/profile/30396",
         "score": "14718",
         "roblox_id": 486004978
     },
-    "282": {
+    "281": {
         "mgs_link": "/profile/37349",
         "score": "14473",
         "roblox_id": 2428353720
     },
-    "283": {
+    "282": {
         "mgs_link": "/profile/35287",
         "score": "14468",
         "roblox_id": 8570420146
     },
-    "284": {
+    "283": {
         "mgs_link": "/profile/37646",
         "score": "14279",
         "roblox_id": 7401436002
     },
-    "285": {
+    "284": {
         "mgs_link": "/profile/31814",
         "score": "14090",
         "roblox_id": 2210423641
     },
-    "286": {
-        "mgs_link": "/profile/29320",
-        "score": "13973",
-        "roblox_id": 2773805440
-    },
-    "287": {
+    "285": {
         "mgs_link": "/profile/33428",
         "score": "13911",
         "roblox_id": 44217470
+    },
+    "286": {
+        "mgs_link": "/profile/36427",
+        "score": "13852",
+        "roblox_id": 2747750702
+    },
+    "287": {
+        "mgs_link": "/profile/29320",
+        "score": "13726",
+        "roblox_id": 2773805440
     },
     "288": {
         "mgs_link": "/profile/29671",
@@ -1495,724 +1495,724 @@
         "roblox_id": null
     },
     "300": {
-        "mgs_link": "/profile/36427",
-        "score": "11520",
-        "roblox_id": 2747750702
-    },
-    "301": {
         "mgs_link": "/profile/24082",
         "score": "11405",
         "roblox_id": 322274919
     },
-    "302": {
+    "301": {
         "mgs_link": "/profile/36264",
         "score": "11324",
         "roblox_id": 492947281
     },
-    "303": {
+    "302": {
         "mgs_link": "/profile/26859",
-        "score": "11140",
+        "score": "11143",
         "roblox_id": 4651588901
     },
-    "304": {
+    "303": {
         "mgs_link": "/profile/39170",
         "score": "11130",
         "roblox_id": 10562880293
     },
-    "305": {
+    "304": {
         "mgs_link": "/profile/25043",
         "score": "11056",
         "roblox_id": 1416885032
     },
-    "306": {
+    "305": {
         "mgs_link": "/profile/21780",
         "score": "10890",
         "roblox_id": 1668234823
     },
-    "307": {
+    "306": {
         "mgs_link": "/profile/22308",
         "score": "10867",
         "roblox_id": 227775444
     },
-    "308": {
+    "307": {
         "mgs_link": "/profile/28717",
         "score": "10754",
         "roblox_id": 1134337211
     },
-    "309": {
+    "308": {
         "mgs_link": "/profile/38130",
         "score": "10674",
         "roblox_id": 5631449678
     },
-    "310": {
+    "309": {
         "mgs_link": "/profile/33929",
         "score": "10485",
         "roblox_id": 106911609
     },
-    "311": {
+    "310": {
         "mgs_link": "/profile/15973",
         "score": "10349",
         "roblox_id": 193887129
     },
-    "312": {
+    "311": {
         "mgs_link": "/profile/27856",
         "score": "10231",
         "roblox_id": 4404017110
     },
-    "313": {
+    "312": {
         "mgs_link": "/profile/39607",
         "score": "10014",
         "roblox_id": 23463777
     },
-    "314": {
+    "313": {
         "mgs_link": "/profile/5668",
         "score": "9958",
         "roblox_id": 689765251
     },
-    "315": {
+    "314": {
         "mgs_link": "/profile/33663",
         "score": "9915",
         "roblox_id": 1436822232
     },
-    "316": {
+    "315": {
         "mgs_link": "/profile/17434",
         "score": "9877",
         "roblox_id": 22674979
     },
-    "317": {
+    "316": {
         "mgs_link": "/profile/28515",
         "score": "9719",
         "roblox_id": 4191085590
     },
-    "318": {
+    "317": {
         "mgs_link": "/profile/18167",
         "score": "9525",
         "roblox_id": 264258544
     },
-    "319": {
+    "318": {
         "mgs_link": "/profile/26070",
         "score": "9497",
         "roblox_id": 9307878
     },
-    "320": {
+    "319": {
         "mgs_link": "/profile/25767",
         "score": "9358",
         "roblox_id": 1181680
     },
-    "321": {
+    "320": {
         "mgs_link": "/profile/22828",
         "score": "9356",
         "roblox_id": 274794507
     },
-    "322": {
+    "321": {
         "mgs_link": "/profile/24610",
         "score": "9104",
         "roblox_id": 3816744386
     },
-    "323": {
+    "322": {
         "mgs_link": "/profile/38166",
         "score": "9034",
         "roblox_id": 361517714
     },
-    "324": {
+    "323": {
         "mgs_link": "/profile/24896",
         "score": "8971",
         "roblox_id": 9130958406
     },
-    "325": {
+    "324": {
         "mgs_link": "",
         "score": "8886",
         "roblox_id": null
     },
-    "326": {
+    "325": {
         "mgs_link": "/profile/27158",
         "score": "8560",
         "roblox_id": 4213274
     },
-    "327": {
+    "326": {
         "mgs_link": "/profile/31892",
         "score": "8487",
         "roblox_id": 3133120195
     },
-    "328": {
+    "327": {
         "mgs_link": "/profile/32351",
         "score": "8445",
         "roblox_id": 3115049281
     },
-    "329": {
+    "328": {
         "mgs_link": "/profile/22838",
         "score": "8338",
         "roblox_id": 1104357724
     },
-    "330": {
+    "329": {
         "mgs_link": "/profile/38525",
         "score": "7973",
         "roblox_id": 1993547546
     },
-    "331": {
+    "330": {
         "mgs_link": "/profile/24214",
         "score": "7964",
         "roblox_id": null
     },
-    "332": {
+    "331": {
         "mgs_link": "/profile/31457",
         "score": "7817",
         "roblox_id": 2545955395
     },
-    "333": {
+    "332": {
         "mgs_link": "/profile/36935",
         "score": "7671",
         "roblox_id": 102356458
     },
-    "334": {
+    "333": {
         "mgs_link": "/profile/16678",
         "score": "7666",
         "roblox_id": 7532344317
     },
-    "335": {
+    "334": {
         "mgs_link": "/profile/8508",
-        "score": "7563",
+        "score": "7567",
         "roblox_id": 59403394
     },
-    "336": {
+    "335": {
         "mgs_link": "/profile/26508",
-        "score": "7533",
+        "score": "7539",
         "roblox_id": 413938595
     },
-    "337": {
+    "336": {
         "mgs_link": "/profile/24287",
         "score": "7479",
         "roblox_id": 3646104917
     },
-    "338": {
+    "337": {
         "mgs_link": "/profile/29629",
         "score": "7278",
         "roblox_id": 459983273
     },
-    "339": {
+    "338": {
         "mgs_link": "/profile/37309",
         "score": "7024",
         "roblox_id": 11034941347
     },
-    "340": {
+    "339": {
         "mgs_link": "/profile/30307",
         "score": "6809",
         "roblox_id": 1191502130
     },
-    "341": {
+    "340": {
         "mgs_link": "/pro/Juicypillow23",
         "score": "6798",
         "roblox_id": 8982671827
     },
-    "342": {
+    "341": {
         "mgs_link": "/profile/36012",
         "score": "6740",
         "roblox_id": 105820899
     },
-    "343": {
+    "342": {
         "mgs_link": "/pro/primal_r",
         "score": "6684",
         "roblox_id": null
     },
-    "344": {
+    "343": {
         "mgs_link": "/profile/26785",
         "score": "6624",
         "roblox_id": 1194683697
     },
-    "345": {
+    "344": {
         "mgs_link": "/profile/30838",
         "score": "6487",
         "roblox_id": 7350299486
     },
-    "346": {
+    "345": {
         "mgs_link": "/profile/32400",
         "score": "6416",
         "roblox_id": 1511314959
     },
-    "347": {
+    "346": {
         "mgs_link": "/profile/33669",
-        "score": "6369",
+        "score": "6391",
         "roblox_id": 9319158469
     },
-    "348": {
+    "347": {
         "mgs_link": "",
         "score": "6301",
         "roblox_id": null
     },
-    "349": {
+    "348": {
         "mgs_link": "/profile/10942",
         "score": "6226",
         "roblox_id": 131136358
     },
-    "350": {
+    "349": {
         "mgs_link": "/profile/29588",
         "score": "6092",
         "roblox_id": 144878301
     },
-    "351": {
+    "350": {
         "mgs_link": "/profile/30326",
         "score": "5930",
         "roblox_id": 10794092151
     },
-    "352": {
+    "351": {
         "mgs_link": "/profile/31664",
         "score": "5777",
         "roblox_id": 2417445371
     },
-    "353": {
+    "352": {
         "mgs_link": "/profile/31753",
         "score": "5764",
         "roblox_id": 7531625634
     },
-    "354": {
+    "353": {
         "mgs_link": "/profile/34353",
         "score": "5707",
         "roblox_id": 617579488
     },
-    "355": {
+    "354": {
         "mgs_link": "/profile/36271",
         "score": "5646",
         "roblox_id": 10092651644
     },
-    "356": {
+    "355": {
         "mgs_link": "/profile/34260",
         "score": "5320",
         "roblox_id": 1837741519
     },
-    "357": {
+    "356": {
         "mgs_link": "/profile/21923",
         "score": "5318",
         "roblox_id": 76071882
     },
-    "358": {
+    "357": {
         "mgs_link": "/profile/35060",
         "score": "5288",
         "roblox_id": null
     },
-    "359": {
+    "358": {
         "mgs_link": "/profile/25321",
         "score": "5207",
         "roblox_id": 1123067675
     },
-    "360": {
+    "359": {
         "mgs_link": "/profile/29731",
         "score": "5065",
         "roblox_id": 4331026
     },
-    "361": {
+    "360": {
         "mgs_link": "/profile/27969",
         "score": "5044",
         "roblox_id": 187661202
     },
-    "362": {
+    "361": {
         "mgs_link": "/profile/25591",
         "score": "4764",
         "roblox_id": 27962206
     },
-    "363": {
+    "362": {
         "mgs_link": "/profile/33011",
         "score": "4712",
         "roblox_id": 97168428
     },
-    "364": {
+    "363": {
         "mgs_link": "/profile/35099",
         "score": "4669",
         "roblox_id": 7472439270
     },
-    "365": {
+    "364": {
         "mgs_link": "/profile/28776",
-        "score": "4353",
+        "score": "4355",
         "roblox_id": 11018350829
     },
-    "366": {
+    "365": {
         "mgs_link": "/profile/19373",
         "score": "4339",
         "roblox_id": 15019619
     },
-    "367": {
+    "366": {
         "mgs_link": "/profile/31270",
         "score": "4245",
         "roblox_id": 1797828252
     },
-    "368": {
+    "367": {
         "mgs_link": "/profile/32733",
         "score": "4207",
         "roblox_id": 973210555
     },
-    "369": {
+    "368": {
         "mgs_link": "/profile/12340",
         "score": "4196",
         "roblox_id": 2704802013
     },
-    "370": {
+    "369": {
         "mgs_link": "/profile/28374",
         "score": "4195",
         "roblox_id": 230816847
     },
-    "371": {
+    "370": {
         "mgs_link": "/profile/28728",
         "score": "4151",
         "roblox_id": 997169479
     },
-    "372": {
+    "371": {
         "mgs_link": "/profile/31576",
         "score": "4134",
         "roblox_id": 19342270
     },
-    "373": {
+    "372": {
         "mgs_link": "/profile/33163",
         "score": "4118",
         "roblox_id": 2628402308
     },
-    "374": {
+    "373": {
         "mgs_link": "/profile/29499",
         "score": "3937",
         "roblox_id": 39345191
     },
-    "375": {
+    "374": {
         "mgs_link": "/profile/24379",
         "score": "3930",
         "roblox_id": 68403249
     },
-    "376": {
+    "375": {
         "mgs_link": "/profile/12644",
         "score": "3846",
         "roblox_id": 3517914
     },
-    "377": {
+    "376": {
         "mgs_link": "/profile/22555",
         "score": "3825",
         "roblox_id": 7796642778
     },
-    "378": {
+    "377": {
         "mgs_link": "/profile/35471",
         "score": "3783",
         "roblox_id": 9043532761
     },
-    "379": {
+    "378": {
         "mgs_link": "/profile/26827",
         "score": "3676",
         "roblox_id": 2663093957
     },
-    "380": {
+    "379": {
         "mgs_link": "/profile/2361",
         "score": "3545",
         "roblox_id": 698598961
     },
-    "381": {
+    "380": {
         "mgs_link": "/profile/32792",
         "score": "3539",
         "roblox_id": 969947912
     },
-    "382": {
+    "381": {
         "mgs_link": "/profile/27924",
         "score": "3486",
         "roblox_id": 113688147
     },
-    "383": {
+    "382": {
         "mgs_link": "/profile/38732",
         "score": "3371",
         "roblox_id": 9391703189
     },
-    "384": {
+    "383": {
         "mgs_link": "/profile/37281",
         "score": "3321",
         "roblox_id": 76222929
     },
-    "385": {
+    "384": {
         "mgs_link": "/profile/3370",
         "score": "3316",
         "roblox_id": 3727197945
     },
-    "386": {
+    "385": {
         "mgs_link": "/profile/19360",
         "score": "3314",
         "roblox_id": 4941968879
     },
-    "387": {
+    "386": {
         "mgs_link": "/profile/27023",
         "score": "3131",
         "roblox_id": 2910782688
     },
-    "388": {
+    "387": {
         "mgs_link": "/profile/30030",
         "score": "3101",
         "roblox_id": 3570173476
     },
-    "389": {
+    "388": {
         "mgs_link": "/profile/35297",
         "score": "3068",
         "roblox_id": 94144501
     },
-    "390": {
+    "389": {
         "mgs_link": "/profile/28854",
         "score": "3019",
         "roblox_id": 289321119
     },
-    "391": {
+    "390": {
         "mgs_link": "/profile/10179",
         "score": "2980",
         "roblox_id": null
     },
-    "392": {
+    "391": {
         "mgs_link": "/profile/27049",
         "score": "2953",
         "roblox_id": null
     },
-    "393": {
+    "392": {
         "mgs_link": "/profile/26359",
         "score": "2893",
         "roblox_id": 709983896
     },
-    "394": {
+    "393": {
         "mgs_link": "",
         "score": "2874",
         "roblox_id": null
     },
-    "395": {
+    "394": {
         "mgs_link": "/profile/34696",
         "score": "2821",
         "roblox_id": 9229703131
     },
-    "396": {
+    "395": {
         "mgs_link": "/profile/29546",
         "score": "2658",
         "roblox_id": 5023537157
     },
-    "397": {
+    "396": {
         "mgs_link": "/profile/31251",
-        "score": "2554",
+        "score": "2559",
         "roblox_id": 422082266
     },
-    "398": {
+    "397": {
         "mgs_link": "/profile/27539",
         "score": "2553",
         "roblox_id": 3495759140
     },
-    "399": {
+    "398": {
         "mgs_link": "/profile/29475",
         "score": "2525",
         "roblox_id": 22109218
     },
-    "400": {
+    "399": {
         "mgs_link": "/profile/26516",
         "score": "2445",
         "roblox_id": 3331399465
     },
-    "401": {
+    "400": {
         "mgs_link": "/profile/33469",
         "score": "2392",
         "roblox_id": 7891865832
     },
-    "402": {
+    "401": {
         "mgs_link": "/profile/35671",
         "score": "2387",
         "roblox_id": 98773318
     },
-    "403": {
+    "402": {
         "mgs_link": "",
         "score": "2300",
         "roblox_id": null
     },
-    "404": {
+    "403": {
         "mgs_link": "/profile/34643",
         "score": "2239",
         "roblox_id": 3388820946
     },
-    "405": {
+    "404": {
         "mgs_link": "/profile/23911",
         "score": "2160",
         "roblox_id": 108854612
     },
-    "406": {
+    "405": {
         "mgs_link": "/profile/36453",
         "score": "1949",
         "roblox_id": null
     },
-    "407": {
+    "406": {
         "mgs_link": "/profile/13095",
         "score": "1858",
         "roblox_id": 152746179
     },
-    "408": {
+    "407": {
         "mgs_link": "/profile/31677",
         "score": "1857",
         "roblox_id": 126179495
     },
-    "409": {
+    "408": {
         "mgs_link": "/profile/38428",
         "score": "1739",
         "roblox_id": 2399026335
     },
-    "410": {
+    "409": {
         "mgs_link": "/profile/23755",
         "score": "1704",
         "roblox_id": 139201954
     },
-    "411": {
+    "410": {
         "mgs_link": "/profile/14928",
         "score": "1677",
         "roblox_id": 1241116927
     },
-    "412": {
+    "411": {
         "mgs_link": "/profile/29474",
         "score": "1652",
         "roblox_id": 487562657
     },
-    "413": {
+    "412": {
         "mgs_link": "/profile/28683",
         "score": "1624",
         "roblox_id": 352881608
     },
-    "414": {
+    "413": {
         "mgs_link": "/profile/28721",
         "score": "1502",
         "roblox_id": 330190
     },
-    "415": {
+    "414": {
         "mgs_link": "/profile/34997",
         "score": "1476",
         "roblox_id": 105966237
     },
-    "416": {
+    "415": {
         "mgs_link": "/profile/29075",
         "score": "1441",
         "roblox_id": 4957041415
     },
-    "417": {
+    "416": {
         "mgs_link": "/profile/30475",
         "score": "1410",
         "roblox_id": 19376569
     },
-    "418": {
+    "417": {
         "mgs_link": "/profile/36612",
         "score": "1381",
         "roblox_id": null
     },
-    "419": {
+    "418": {
         "mgs_link": "/profile/23291",
         "score": "1352",
         "roblox_id": 134048330
     },
-    "420": {
+    "419": {
         "mgs_link": "/profile/39026",
         "score": "1317",
         "roblox_id": null
     },
-    "421": {
+    "420": {
         "mgs_link": "/profile/31484",
         "score": "1301",
         "roblox_id": 89359807
     },
-    "422": {
+    "421": {
         "mgs_link": "/profile/37241",
         "score": "1228",
         "roblox_id": 181647033
     },
-    "423": {
+    "422": {
         "mgs_link": "/profile/38889",
         "score": "1220",
         "roblox_id": 10718724330
     },
-    "424": {
+    "423": {
         "mgs_link": "/profile/5815",
         "score": "1212",
         "roblox_id": 1716672107
     },
-    "425": {
+    "424": {
         "mgs_link": "/profile/30980",
         "score": "1210",
         "roblox_id": 4674906102
     },
-    "426": {
+    "425": {
         "mgs_link": "/profile/39462",
         "score": "1202",
         "roblox_id": 12024967135
     },
-    "427": {
+    "426": {
         "mgs_link": "/profile/31168",
         "score": "1174",
         "roblox_id": 7639509458
     },
-    "428": {
+    "427": {
         "mgs_link": "/profile/30677",
         "score": "1148",
         "roblox_id": null
     },
-    "429": {
+    "428": {
         "mgs_link": "/profile/27836",
         "score": "1136",
         "roblox_id": 117135588
     },
-    "430": {
+    "429": {
         "mgs_link": "/profile/32573",
         "score": "1122",
         "roblox_id": 547498991
     },
-    "431": {
+    "430": {
         "mgs_link": "/profile/31634",
         "score": "1096",
         "roblox_id": 2482834
     },
-    "432": {
+    "431": {
         "mgs_link": "/profile/31178",
         "score": "1078",
         "roblox_id": 49271755
     },
-    "433": {
+    "432": {
         "mgs_link": "/profile/26959",
         "score": "1005",
         "roblox_id": 1474127542
     },
-    "434": {
+    "433": {
         "mgs_link": "/profile/37385",
         "score": "969",
         "roblox_id": 10679679377
     },
-    "435": {
+    "434": {
         "mgs_link": "/profile/31914",
         "score": "964",
         "roblox_id": 5135588584
     },
-    "436": {
+    "435": {
         "mgs_link": "/profile/23394",
         "score": "941",
         "roblox_id": 998244782
     },
-    "437": {
+    "436": {
         "mgs_link": "/profile/28937",
         "score": "909",
         "roblox_id": 2564003497
     },
-    "438": {
+    "437": {
         "mgs_link": "/profile/32603",
         "score": "908",
         "roblox_id": 2374154347
     },
-    "439": {
+    "438": {
         "mgs_link": "/profile/28558",
         "score": "883",
         "roblox_id": 5135711156
     },
-    "440": {
+    "439": {
         "mgs_link": "/profile/39651",
         "score": "800",
         "roblox_id": 5593640975
     },
-    "441": {
+    "440": {
         "mgs_link": "",
         "score": "799",
         "roblox_id": null
     },
-    "442": {
+    "441": {
         "mgs_link": "/profile/34769",
         "score": "788",
         "roblox_id": 5485812936
     },
-    "443": {
+    "442": {
         "mgs_link": "/profile/38591",
         "score": "758",
         "roblox_id": 7791990324
+    },
+    "443": {
+        "mgs_link": "/profile/34182",
+        "score": "742",
+        "roblox_id": 3703801060
     },
     "444": {
         "mgs_link": "/profile/30382",
@@ -2385,44 +2385,44 @@
         "roblox_id": 4990281043
     },
     "478": {
-        "mgs_link": "/profile/34182",
-        "score": "32",
-        "roblox_id": 3703801060
-    },
-    "479": {
         "mgs_link": "/profile/38545",
         "score": "32",
         "roblox_id": 8727795849
     },
-    "480": {
+    "479": {
         "mgs_link": "/profile/12702",
         "score": "31",
         "roblox_id": 4007817780
     },
-    "481": {
+    "480": {
         "mgs_link": "/profile/30987",
         "score": "31",
         "roblox_id": 641337477
     },
-    "482": {
+    "481": {
         "mgs_link": "/profile/34104",
         "score": "26",
         "roblox_id": 832230
     },
-    "483": {
+    "482": {
         "mgs_link": "/profile/28279",
         "score": "25",
         "roblox_id": 116475224
     },
-    "484": {
+    "483": {
         "mgs_link": "/profile/26735",
         "score": "24",
         "roblox_id": 4584047352
     },
-    "485": {
+    "484": {
         "mgs_link": "/profile/26765",
         "score": "19",
         "roblox_id": 1928828694
+    },
+    "485": {
+        "mgs_link": "/profile/32305",
+        "score": "18",
+        "roblox_id": 21750121
     },
     "486": {
         "mgs_link": "/profile/12836",
@@ -2430,19 +2430,19 @@
         "roblox_id": 56703456
     },
     "487": {
-        "mgs_link": "/profile/32305",
-        "score": "18",
-        "roblox_id": 21750121
-    },
-    "488": {
         "mgs_link": "/profile/24011",
         "score": "16",
         "roblox_id": 360825299
     },
-    "489": {
+    "488": {
         "mgs_link": "/profile/30927",
         "score": "15",
         "roblox_id": 69555326
+    },
+    "489": {
+        "mgs_link": "/profile/383",
+        "score": "14",
+        "roblox_id": 1344072910
     },
     "490": {
         "mgs_link": "/profile/23382",
@@ -2450,17 +2450,17 @@
         "roblox_id": 108888019
     },
     "491": {
+        "mgs_link": "/profile/29791",
+        "score": "11",
+        "roblox_id": 3552487440
+    },
+    "492": {
         "mgs_link": "/profile/33672",
         "score": "11",
         "roblox_id": 8991427650
     },
-    "492": {
-        "mgs_link": "/profile/28159",
-        "score": "11",
-        "roblox_id": 3552487440
-    },
     "493": {
-        "mgs_link": "/profile/29791",
+        "mgs_link": "/profile/28159",
         "score": "11",
         "roblox_id": 3552487440
     },
@@ -2475,9 +2475,9 @@
         "roblox_id": 1575000912
     },
     "496": {
-        "mgs_link": "/profile/383",
+        "mgs_link": "/profile/21740",
         "score": "9",
-        "roblox_id": 1344072910
+        "roblox_id": 10767439138
     },
     "497": {
         "mgs_link": "/profile/29376",
@@ -2485,14 +2485,14 @@
         "roblox_id": 87870668
     },
     "498": {
-        "mgs_link": "/profile/21740",
-        "score": "9",
-        "roblox_id": 10767439138
-    },
-    "499": {
         "mgs_link": "/profile/24900",
         "score": "8",
         "roblox_id": 2582608237
+    },
+    "499": {
+        "mgs_link": "/profile/26933",
+        "score": "7",
+        "roblox_id": 3206121588
     },
     "500": {
         "mgs_link": "/profile/30369",
@@ -2505,9 +2505,9 @@
         "roblox_id": 2705855777
     },
     "502": {
-        "mgs_link": "/profile/26933",
-        "score": "7",
-        "roblox_id": 3206121588
+        "mgs_link": "/profile/33693",
+        "score": "6",
+        "roblox_id": 304054167
     },
     "503": {
         "mgs_link": "/profile/29878",
@@ -2515,9 +2515,9 @@
         "roblox_id": 470457483
     },
     "504": {
-        "mgs_link": "/profile/28704",
+        "mgs_link": "/profile/31498",
         "score": "6",
-        "roblox_id": 977452116
+        "roblox_id": 6180194698
     },
     "505": {
         "mgs_link": "/profile/17071",
@@ -2525,64 +2525,64 @@
         "roblox_id": 2376395291
     },
     "506": {
-        "mgs_link": "/profile/33693",
+        "mgs_link": "/profile/28704",
         "score": "6",
-        "roblox_id": 304054167
+        "roblox_id": 977452116
     },
     "507": {
-        "mgs_link": "/profile/31498",
-        "score": "6",
-        "roblox_id": 6180194698
-    },
-    "508": {
         "mgs_link": "/profile/36560",
         "score": "5",
         "roblox_id": 9951091694
     },
-    "509": {
-        "mgs_link": "/profile/10859",
-        "score": "3",
-        "roblox_id": null
-    },
-    "510": {
+    "508": {
         "mgs_link": "/profile/39617",
         "score": "3",
         "roblox_id": 309711995
     },
-    "511": {
-        "mgs_link": "/profile/34159",
-        "score": "3",
-        "roblox_id": 726509137
-    },
-    "512": {
-        "mgs_link": "/profile/33187",
-        "score": "3",
-        "roblox_id": 2733668944
-    },
-    "513": {
+    "509": {
         "mgs_link": "/profile/38212",
         "score": "3",
         "roblox_id": 8750556590
     },
-    "514": {
-        "mgs_link": "/profile/28659",
+    "510": {
+        "mgs_link": "/profile/10859",
         "score": "3",
-        "roblox_id": 1826478106
+        "roblox_id": null
     },
-    "515": {
-        "mgs_link": "/profile/11771",
-        "score": "3",
-        "roblox_id": 4767178869
-    },
-    "516": {
+    "511": {
         "mgs_link": "/profile/7667",
         "score": "3",
         "roblox_id": 2212872798
     },
-    "517": {
+    "512": {
+        "mgs_link": "/profile/28659",
+        "score": "3",
+        "roblox_id": 1826478106
+    },
+    "513": {
+        "mgs_link": "/profile/34159",
+        "score": "3",
+        "roblox_id": 726509137
+    },
+    "514": {
+        "mgs_link": "/profile/33187",
+        "score": "3",
+        "roblox_id": 2733668944
+    },
+    "515": {
         "mgs_link": "/profile/16459",
         "score": "3",
         "roblox_id": 21122272
+    },
+    "516": {
+        "mgs_link": "/profile/11771",
+        "score": "3",
+        "roblox_id": 4767178869
+    },
+    "517": {
+        "mgs_link": "/profile/33691",
+        "score": "2",
+        "roblox_id": 117802326
     },
     "518": {
         "mgs_link": "/profile/7196",
@@ -2590,11 +2590,6 @@
         "roblox_id": 131206895
     },
     "519": {
-        "mgs_link": "/profile/33691",
-        "score": "2",
-        "roblox_id": 117802326
-    },
-    "520": {
         "mgs_link": "/profile/22202",
         "score": "1",
         "roblox_id": 54169502
